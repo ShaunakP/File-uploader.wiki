@@ -21,13 +21,32 @@ options = {
    retryTimes: 2
 }
 ux.fileUploader.showPicker(options)
-.on("ux.success", function(event){
-    
+.on("ux.success", function(response){
+  //Response is array of uploaded files: See below sample 
 })
-.on("ux.failure", function(event){
-   
+.on("ux.failure", function(response){
+ //Response is array of failed files: See below sample 
 });
 
+//Response metadata sample
+[{
+      "filename": "2013-chevrolet-camaro-zl1-convertible-front-view.jpg",
+      "handle": "LRo5iqvXSFWx0nk2rAMU",
+      "mimetype": "image/jpeg",
+      "originalPath": "2013-chevrolet-camaro-zl1-convertible-front-view.jpg",
+      "size": 1166998,
+      "source": "local_file_system",
+      "url": "https://cdn.filestackcontent.com/LRo5iqvXSFWx0nk2rAMU",
+      "uploadId": "17a863eae43ed50d353214d478a8818c",
+      "originalFile": {
+        "name": "2013-chevrolet-camaro-zl1-convertible-front-view.jpg",
+        "type": "image/jpeg",
+        "size": 1166998
+      },
+      "status": "Stored",
+      "key": "2013-chevrolet-camaro-zl1-convertible-front-view.jpg",
+      "container": "peddle-filestack-dev"
+}]
 //Stand-alone Upload function to upload single file to bucket
 ux.fileUploader.upload(localFileUrl, options)
 .on("ux.success", function(response){
