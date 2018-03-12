@@ -1,10 +1,18 @@
 # uxFileUploader
 
-### HTML code:
+### HTML code for Chrome, Safari and Firefox:
 
 Add below script tag to your HTML document in order to use Filestack FilePicker:
 ```html
+<div id="filePicker"></div>
 <script src="//static.filestackapi.com/v3/filestack-0.11.1.js"></script>
+
+```
+
+### HTML code for Edge and IE 8,9,10:
+Add below script tag to your HTML document in order to use custom file picker plugin:
+```html
+<div id="filePicker"></div>
 ```
 
 ### File picker code:
@@ -20,7 +28,7 @@ options = {
    concurrenctUploads: 4,
    retryTimes: 2
 }
-ux.fileUploader.showPicker(options)
+$("#filePicker").uxFileUploader.("openPicker", options)
 .on("ux.success", function(response){
   //Response is array of uploaded files: See below sample 
 })
@@ -71,7 +79,7 @@ ux.fileUploader.showPicker(options)
 ### Delete file code:
 ```javascript
 //Stand-alone Delete function to delete single file from bucket
-ux.fileUploader.delete(fileUrl)
+$("#filePicker").uxFileUploader.("delete", fileUrl)
 .on("ux.success", function(response){
   console.log("Status code: " + response.statusCode + " Message: " + response.text);
 })
