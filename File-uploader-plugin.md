@@ -28,7 +28,7 @@ ux.fileUploader.showPicker(options)
  //Response is array of failed files: See below sample 
 });
 
-//Response metadata sample
+/*Response metadata sample
 [{
       "filename": "2013-chevrolet-camaro-zl1-convertible-front-view.jpg",
       "handle": "LRo5iqvXSFWx0nk2rAMU",
@@ -47,6 +47,8 @@ ux.fileUploader.showPicker(options)
       "key": "2013-chevrolet-camaro-zl1-convertible-front-view.jpg",
       "container": "peddle-filestack-dev"
 }]
+*/
+
 //Stand-alone Upload function to upload single file to bucket
 ux.fileUploader.upload(localFileUrl, options)
 .on("ux.success", function(response){
