@@ -9,19 +9,20 @@ Add below script tag to your HTML document:
 ### Javascript code:
 
 ```javascript
-$("#upload-button").uxFileUploader({
-
-
-})
+//Initialize file uploader to be called on click of button
+options = {}
+$("#upload-button").uxFileUploader(options)
 .on("ux.fileUploadSuccess", function(event){
     alert("Logic fields are valid! Please execute your code..");
 })
 .on("ux.fileUploadFail", function(event){
     alert("Logic fields are valid! Please execute your code..");
 });
-
+//To show file picker on click of a button
 $("#upload-button").uxFileUploader("showPicker");
-ux.fileuploader.upload([files],options, successCallback, failureCallback);
-ux.fileuploader.delete([files],options, successCallback, failureCallback);
+//Stand-alone Upload function to upload single or multiple files to bucket
+ux.fileuploader.upload([fileUrls], options, successCallback, failureCallback);
+//Stand-alone Delete function to delete multiple files from bucket
+ux.fileuploader.delete([fileUrls], options, successCallback, failureCallback);
 
 ```
