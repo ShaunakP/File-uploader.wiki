@@ -13,6 +13,7 @@ Add below script tag to your HTML document in order to use Filestack FilePicker:
 Add below script tag to your HTML document in order to use custom file picker plugin:
 ```html
 <div id="filePicker"></div>
+<!-- TODO: Need to add IE compatible Jquery file picker plugin  -->
 ```
 
 ### File picker code:
