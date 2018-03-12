@@ -9,25 +9,23 @@ Add below script tag to your HTML document in order to use Filestack FilePicker:
 ### Javascript code:
 
 ```javascript
+
 //Initialize file uploader to be called on click of button
 options = {
-   accept: ["image","video","audio","pdf","doc","xls","txt", "any"],
+   accept: ["image","video","pdf","doc","xls","txt", "any"],
    minFiles: 1,
    maxFiles: 20,
    maxSize: 1024, 
    concurrenctUploads: 4,
    retryTimes: 2
 }
-$("#upload-button").uxFileUploader(options)
+ux.fileUploader.showPicker(options)
 .on("ux.filesUploaded", function(event){
     
 })
 .on("ux.filesFailed", function(event){
    
 });
-
-//To show file picker on click of a button
-$("#upload-button").uxFileUploader("showPicker");
 
 //Stand-alone Upload function to upload single or multiple files to bucket
 ux.fileUploader.upload([fileUrls], options)
