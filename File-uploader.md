@@ -30,11 +30,21 @@ $("#upload-button").uxFileUploader(options)
 $("#upload-button").uxFileUploader("showPicker");
 
 //Stand-alone Upload function to upload single or multiple files to bucket
-ux.fileUploader.upload([fileUrls], successCallback, failureCallback);
-ux.fileUploader.upload([fileUrls], options, successCallback, failureCallback);
+ux.fileUploader.upload([fileUrls], options)
+.on("ux.filesUploaded", function(event){
+    
+})
+.on("ux.filesFailed", function(event){
+   
+});
 
 //Stand-alone Delete function to delete multiple files from bucket
-ux.fileUploader.delete([fileUrls], successCallback, failureCallback);
-ux.fileUploader.delete([fileUrls], options, successCallback, failureCallback);
+ux.fileUploader.delete([fileUrls], options)
+.on("ux.filesUploaded", function(event){
+    
+})
+.on("ux.filesFailed", function(event){
+   
+});
 
 ```
