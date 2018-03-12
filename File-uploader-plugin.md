@@ -7,7 +7,7 @@ Add below script tag to your HTML document in order to use Filestack FilePicker:
 <script src="//static.filestackapi.com/v3/filestack-0.11.1.js"></script>
 ```
 
-### Javascript code:
+### File picker code:
 
 ```javascript
 
@@ -27,9 +27,10 @@ ux.fileUploader.showPicker(options)
 .on("ux.failure", function(response){
  //Response is array of failed files: See below sample 
 });
+```
 
 ### Success response sample
-/*
+```
 [{
       "filename": "2013-chevrolet-camaro-zl1-convertible-front-view.jpg",
       "handle": "LRo5iqvXSFWx0nk2rAMU",
@@ -48,10 +49,10 @@ ux.fileUploader.showPicker(options)
       "key": "2013-chevrolet-camaro-zl1-convertible-front-view.jpg",
       "container": "peddle-filestack-dev"
 }]
-*/
+```
 
 ### Failure response sample
-/*
+```
 [{
       "filename": "FInH1oY.jpg",
       "mimetype": "image/jpeg",
@@ -65,7 +66,11 @@ ux.fileUploader.showPicker(options)
         "size": 4481233
       }
 }]
-*/
+```
+
+### Upload file code:
+```javascript
+
 //Stand-alone Upload function to upload single file to bucket
 ux.fileUploader.upload(localFileUrl, options)
 .on("ux.success", function(response){
@@ -74,7 +79,10 @@ ux.fileUploader.upload(localFileUrl, options)
 .on("ux.failure", function(error){
    
 });
+```
 
+### Delete file code:
+```javascript
 //Stand-alone Delete function to delete single file from bucket
 ux.fileUploader.delete(fileUrl)
 .on("ux.success", function(response){
