@@ -12,8 +12,9 @@ Add below script tag to your HTML document in order to use Filestack FilePicker:
 //Initialize file uploader to be called on click of button
 options = {
    accept: ["image","video","audio","pdf","doc","xls","txt", "any"],
+   minFiles: 1,
    maxFiles: 20,
-   maxSize: 10, 
+   maxSize: 1024, 
    concurrenctUploads: 4,
    retryTimes: 2
 }
