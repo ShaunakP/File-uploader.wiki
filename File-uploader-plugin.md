@@ -40,20 +40,10 @@ ux.fileUploader.upload(localFileUrl, options)
 //Stand-alone Delete function to delete single file from bucket
 ux.fileUploader.delete(fileUrl)
 .on("ux.success", function(response){
-/*
-  response = {
-    statusCode : 200,
-    text: "success",
-  }
-*/
+  console.log("Status code: " + response.statusCode + " Message: " + response.text);
 })
 .on("ux.failure", function(response){
-/*
-  response = {
-    statusCode : 404,
-    text: "File not found",
-  }
-*/
+  console.log("Status code: " + response.statusCode + " Message: " + response.text);
 });
 
 ```
