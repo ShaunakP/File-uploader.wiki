@@ -21,28 +21,28 @@ options = {
    retryTimes: 2
 }
 ux.fileUploader.showPicker(options)
-.on("ux.filesUploaded", function(event){
+.on("ux.success", function(event){
     
 })
-.on("ux.filesFailed", function(event){
+.on("ux.failure", function(event){
    
 });
 
 //Stand-alone Upload function to upload single or multiple files to bucket
 ux.fileUploader.upload([fileUrls], options)
-.on("ux.filesUploaded", function(event){
+.on("ux.success", function(event){
     
 })
-.on("ux.filesFailed", function(event){
+.on("ux.failure", function(event){
    
 });
 
 //Stand-alone Delete function to delete multiple files from bucket
-ux.fileUploader.delete([fileUrls])
-.on("ux.filesUploaded", function(event){
+ux.fileUploader.delete(fileUrl)
+.on("ux.success", function(event){
     
 })
-.on("ux.filesFailed", function(event){
+.on("ux.failure", function(event){
    
 });
 
