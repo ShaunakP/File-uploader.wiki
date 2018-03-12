@@ -30,10 +30,10 @@ options = {
    retryTimes: 2
 }
 $("#filePicker").uxFileUploader.("openPicker", options)
-.on("ux.success", function(response){
+.on("success", function(response){
   //Response is array of uploaded files: See below sample 
 })
-.on("ux.failure", function(response){
+.on("failure", function(response){
  //Response is array of failed files: See below sample 
 });
 ```
@@ -81,10 +81,10 @@ $("#filePicker").uxFileUploader.("openPicker", options)
 ```javascript
 //Stand-alone Delete function to delete single file from bucket
 $("#filePicker").uxFileUploader.("delete", fileUrl)
-.on("ux.success", function(response){
+.on("success", function(response){
   console.log("Status code: " + response.statusCode + " Message: " + response.text);
 })
-.on("ux.failure", function(response){
+.on("failure", function(response){
   console.log("Status code: " + response.statusCode + " Message: " + response.text);
 });
 
