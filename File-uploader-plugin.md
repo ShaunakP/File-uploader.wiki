@@ -41,18 +41,18 @@ ux.fileUploader.upload(localFileUrl, options)
 ux.fileUploader.delete(fileUrl)
 .on("ux.success", function(response){
 /*
-response = {
-statusCode : 200,
-text: "success",
-}
+  response = {
+    statusCode : 200,
+    text: "success",
+  }
 */
 })
 .on("ux.failure", function(response){
-   /*
-response = {
-statusCode : 404,
-text: "File not found",
-}
+/*
+  response = {
+    statusCode : 404,
+    text: "File not found",
+  }
 */
 });
 
