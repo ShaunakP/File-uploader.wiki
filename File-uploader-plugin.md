@@ -28,7 +28,8 @@ ux.fileUploader.showPicker(options)
  //Response is array of failed files: See below sample 
 });
 
-/*Response metadata sample
+### Success response sample
+/*
 [{
       "filename": "2013-chevrolet-camaro-zl1-convertible-front-view.jpg",
       "handle": "LRo5iqvXSFWx0nk2rAMU",
@@ -49,6 +50,22 @@ ux.fileUploader.showPicker(options)
 }]
 */
 
+### Failure response sample
+/*
+[{
+      "filename": "FInH1oY.jpg",
+      "mimetype": "image/jpeg",
+      "originalPath": "FInH1oY.jpg",
+      "size": 4481233,
+      "source": "local_file_system",
+      "uploadId": "fc9e8ec7a46634b680dd9057191437cf",
+      "originalFile": {
+        "name": "FInH1oY.jpg",
+        "type": "image/jpeg",
+        "size": 4481233
+      }
+}]
+*/
 //Stand-alone Upload function to upload single file to bucket
 ux.fileUploader.upload(localFileUrl, options)
 .on("ux.success", function(response){
