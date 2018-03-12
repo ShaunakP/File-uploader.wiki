@@ -11,24 +11,14 @@ Add below script tag to your HTML document in order to use Filestack FilePicker:
 ```javascript
 //Initialize file uploader to be called on click of button
 options = {
-   accept:["image","video","audio","pdf","doc","xls","txt", "any"], //default-any
-minFiles:1,
-      maxFiles:10,
-      maxSize:10485760 (1024*1024*10)
-      imageMax: [800, 600],
-      imageMin: [800, 600],
-      disableThumbnails: true
-uploadInBackground: false
-disableTransformer: true
-rejectOnCancel: true
-allowManualRetry: false
-rootId ='__filestack-picker'
-concurrency: 4,
-transformations: { rotate: true },
-transformations: { crop: true },
-storeTo: { path: ""/myfiles/1234.png"" }
-storeTo: { container: 'peddle-finance-dev' }
-storeTo: { access: 'public' }
+   accept:["image","video","audio","pdf","doc","xls","txt", "any"],
+   maxFiles:10, //default-10
+   imageMax: [1920, 1080],
+   imageMin: [320, 240], 
+   concurrency : 4,
+   storeTo: { path: ""/myfiles/1234.png"" }
+   storeTo: { container: 'peddle-finance-dev' }
+   storeTo: { access: 'public' }
 }
 $("#upload-button").uxFileUploader(options)
 .on("ux.filesUploaded", function(event){
