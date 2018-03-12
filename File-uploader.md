@@ -13,16 +13,21 @@ Add below script tag to your HTML document:
 options = {}
 $("#upload-button").uxFileUploader(options)
 .on("ux.fileUploadSuccess", function(event){
-    alert("Logic fields are valid! Please execute your code..");
+    
 })
 .on("ux.fileUploadFail", function(event){
-    alert("Logic fields are valid! Please execute your code..");
+   
 });
+
 //To show file picker on click of a button
 $("#upload-button").uxFileUploader("showPicker");
+
 //Stand-alone Upload function to upload single or multiple files to bucket
+ux.fileuploader.upload([fileUrls], successCallback, failureCallback);
 ux.fileuploader.upload([fileUrls], options, successCallback, failureCallback);
+
 //Stand-alone Delete function to delete multiple files from bucket
+ux.fileuploader.delete([fileUrls], successCallback, failureCallback);
 ux.fileuploader.delete([fileUrls], options, successCallback, failureCallback);
 
 ```
