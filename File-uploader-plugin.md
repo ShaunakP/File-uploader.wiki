@@ -28,21 +28,21 @@ ux.fileUploader.showPicker(options)
    
 });
 
-//Stand-alone Upload function to upload single or multiple files to bucket
-ux.fileUploader.upload([fileUrls], options)
-.on("ux.success", function(event){
+//Stand-alone Upload function to upload single file to bucket
+ux.fileUploader.upload(localFileUrl, options)
+.on("ux.success", function(response){
     
 })
-.on("ux.failure", function(event){
+.on("ux.failure", function(error){
    
 });
 
-//Stand-alone Delete function to delete multiple files from bucket
+//Stand-alone Delete function to delete single file from bucket
 ux.fileUploader.delete(fileUrl)
-.on("ux.success", function(event){
+.on("ux.success", function(response){
     
 })
-.on("ux.failure", function(event){
+.on("ux.failure", function(error){
    
 });
 
