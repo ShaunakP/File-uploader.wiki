@@ -3,8 +3,9 @@
 ### HTML code:
 
 Add below script tag to your HTML document in order to use Filestack FilePicker:
+```html
 <script src="//static.filestackapi.com/v3/filestack-0.11.1.js"></script>
-
+```
 
 ### Javascript code:
 
