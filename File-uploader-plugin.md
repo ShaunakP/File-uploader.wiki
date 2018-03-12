@@ -38,7 +38,7 @@ ux.fileUploader.upload([fileUrls], options)
 });
 
 //Stand-alone Delete function to delete multiple files from bucket
-ux.fileUploader.delete([fileUrls], options)
+ux.fileUploader.delete([fileUrls])
 .on("ux.filesUploaded", function(event){
     
 })
