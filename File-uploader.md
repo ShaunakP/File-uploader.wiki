@@ -2,7 +2,7 @@
 
 ### HTML code:
 
-Add below script tag to your HTML document:
+Add below script tag to your HTML document in order to use Filestack FilePicker:
 <script src="//static.filestackapi.com/v3/filestack-0.11.1.js"></script>
 
 
@@ -15,7 +15,7 @@ $("#upload-button").uxFileUploader(options)
 .on("ux.fileUploadSuccess", function(event){
     
 })
-.on("ux.fileUploadFail", function(event){
+.on("ux.fileUploadFailure", function(event){
    
 });
 
@@ -23,11 +23,11 @@ $("#upload-button").uxFileUploader(options)
 $("#upload-button").uxFileUploader("showPicker");
 
 //Stand-alone Upload function to upload single or multiple files to bucket
-ux.fileuploader.upload([fileUrls], successCallback, failureCallback);
-ux.fileuploader.upload([fileUrls], options, successCallback, failureCallback);
+ux.fileUploader.upload([fileUrls], successCallback, failureCallback);
+ux.fileUploader.upload([fileUrls], options, successCallback, failureCallback);
 
 //Stand-alone Delete function to delete multiple files from bucket
-ux.fileuploader.delete([fileUrls], successCallback, failureCallback);
-ux.fileuploader.delete([fileUrls], options, successCallback, failureCallback);
+ux.fileUploader.delete([fileUrls], successCallback, failureCallback);
+ux.fileUploader.delete([fileUrls], options, successCallback, failureCallback);
 
 ```
