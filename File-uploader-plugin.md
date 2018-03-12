@@ -68,19 +68,6 @@ ux.fileUploader.showPicker(options)
 }]
 ```
 
-### Upload file code:
-```javascript
-
-//Stand-alone Upload function to upload single file to bucket
-ux.fileUploader.upload(localFileUrl, options)
-.on("ux.success", function(response){
-    
-})
-.on("ux.failure", function(error){
-   
-});
-```
-
 ### Delete file code:
 ```javascript
 //Stand-alone Delete function to delete single file from bucket
